@@ -43,6 +43,10 @@ Ship Clawd / Cheshire-schema agents, then register them on **Robinhood Chain** (
 
 Hosted surfaces: [agent hub](https://cheshireterminal.ai/agents) · [eliza studio](https://cheshireterminal.ai/eliza-agents) · [agent forge](https://cheshireterminal.ai/agents/forge) · [CLI hub](https://cheshireterminal.ai/cli) · [catalog API](https://cheshireterminal.ai/api/agents/catalog)
 
+### LEAN Agents — research fleet
+
+The [LEAN fleet overlay](docs/lean-fleet.json) connects this catalog to [SolanaOS](https://github.com/Solizardking/SolanaOS/pull/3), [OpenClawd Agent Kit](https://github.com/Solizardking/OpenClawd-agent-kit), [Son of Anton](https://github.com/Solizardking/aristotle-agent), and [SkillHub](https://github.com/Solizardking/skillhub-main). These are proposed roles, not certified agents. Existing catalog entries and on-chain identity registrations do not establish proof correctness. Guardian lockdown remains mandatory; no live actions or minting are enabled by this overlay.
+
 ### Open-source companion repos
 
 | Repo | Role | Site hub |
