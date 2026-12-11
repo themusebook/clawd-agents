@@ -1,0 +1,60 @@
+{
+  "schema": "clawd.lean-fleet-overlay.v1",
+  "status": "research-preview",
+  "execution": "disabled",
+  "catalogSource": "agents-catalog.json",
+  "existingCatalogCertification": "not_assessed",
+  "roles": [
+    {
+      "id": "lean-trader",
+      "skills": [
+        "solana/lean-paper-trading",
+        "solana/lean-proof-verification"
+      ],
+      "mode": "paper"
+    },
+    {
+      "id": "lean-coder",
+      "skills": [
+        "solana/lean-verified-coding",
+        "solana/lean-proof-verification"
+      ],
+      "mode": "sandbox"
+    },
+    {
+      "id": "son-of-anton",
+      "skills": [
+        "solana/lean-proof-verification"
+      ],
+      "mode": "approval-required"
+    },
+    {
+      "id": "lean-guardian",
+      "skills": [
+        "solana/lean-proof-verification"
+      ],
+      "mode": "deny-by-default"
+    },
+    {
+      "id": "lean-witness",
+      "skills": [
+        "solana/lean-onchain-attestation"
+      ],
+      "mode": "offline"
+    },
+    {
+      "id": "lean-auditor",
+      "skills": [
+        "solana/lean-proof-verification",
+        "solana/lean-onchain-attestation"
+      ],
+      "mode": "read-only"
+    }
+  ],
+  "policy": {
+    "proofStatus": "not_checked",
+    "anchorStatus": "not_submitted",
+    "allowLiveExecution": false
+  },
+  "integration": "https://github.com/Solizardking/SolanaOS/pull/3"
+}
